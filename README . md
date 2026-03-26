@@ -1,0 +1,16 @@
+# Scalable Web Hosting using GCP
+
+## Description
+This project shows how to deploy a website using Google Cloud Platform.
+
+## Technologies Used
+- Google Cloud Platform
+- Compute Engine
+- Networking
+
+## Features
+- Secure hosting
+- Basic cloud setup
+
+## Outcome
+Website deployed successfully using GCP.
